@@ -7,7 +7,7 @@ def calculate_average(*scores: float) -> float:
     if not valid_scores:
         return 0, "Yếu"
     
-    avg_score = round(sum(scores)/len(scores),2)
+    avg_score = round(sum(valid_scores)/len(valid_scores), 2)
     
     if avg_score >= 8.0: qualification = "Giỏi"
     elif avg_score >= 6.5: qualification = "Khá"
